@@ -1,0 +1,188 @@
+[
+  {
+    "id": 1,
+    "name": "Aquatics",
+    "description": "Includes swimming, diving, water polo, artistic swimming",
+    "category": "Water / Multi-discipline"
+  },
+  {
+    "id": 2,
+    "name": "Archery",
+    "description": "Target archery",
+    "category": "Precision"
+  },
+  {
+    "id": 3,
+    "name": "Athletics",
+    "description": "Track & field events (running, jumping, throwing)",
+    "category": "Track & Field"
+  },
+  {
+    "id": 4,
+    "name": "Badminton",
+    "description": "Racket sport",
+    "category": "Racket/Net"
+  },
+  {
+    "id": 5,
+    "name": "Basketball",
+    "description": "Includes 5x5 and 3x3 formats",
+    "category": "Team Sport"
+  },
+  {
+    "id": 6,
+    "name": "Boxing",
+    "description": "Combat sport with weight categories",
+    "category": "Combat"
+  },
+  {
+    "id": 7,
+    "name": "Canoeing",
+    "description": "Sprint & slalom canoe/kayak",
+    "category": "Water / Paddling"
+  },
+  {
+    "id": 8,
+    "name": "Cycling",
+    "description": "Road, track, mountain bike, BMX",
+    "category": "Pedal / Wheel"
+  },
+  {
+    "id": 9,
+    "name": "Equestrian",
+    "description": "Dressage, jumping, eventing",
+    "category": "Animal / Multi-discipline"
+  },
+  {
+    "id": 10,
+    "name": "Fencing",
+    "description": "Swords sport (foil, epee, sabre)",
+    "category": "Combat / Precision"
+  },
+  {
+    "id": 11,
+    "name": "Football",
+    "description": "Soccer; men's and women's tournaments",
+    "category": "Team Sport"
+  },
+  {
+    "id": 12,
+    "name": "Golf",
+    "description": "Stroke play and match play formats",
+    "category": "Precision / Individual"
+  },
+  {
+    "id": 13,
+    "name": "Gymnastics",
+    "description": "Artistic, rhythmic, trampoline",
+    "category": "Individual / Multi-discipline"
+  },
+  {
+    "id": 14,
+    "name": "Handball",
+    "description": "Indoor team handball",
+    "category": "Team Sport"
+  },
+  {
+    "id": 15,
+    "name": "Hockey",
+    "description": "Field hockey (men’s & women’s)",
+    "category": "Team Sport"
+  },
+  {
+    "id": 16,
+    "name": "Judo",
+    "description": "Modern martial art combat sport",
+    "category": "Combat"
+  },
+  {
+    "id": 17,
+    "name": "Modern Pentathlon",
+    "description": "Fencing, swimming, equestrian, shooting & running",
+    "category": "Multi-discipline"
+  },
+  {
+    "id": 18,
+    "name": "Rowing",
+    "description": "Crew boats on water",
+    "category": "Water / Team/Individual"
+  },
+  {
+    "id": 19,
+    "name": "Rugby",
+    "description": "Rugby sevens format",
+    "category": "Team Sport"
+  },
+  {
+    "id": 20,
+    "name": "Sailing",
+    "description": "Boat sailing across wind & water",
+    "category": "Water / Precision"
+  },
+  {
+    "id": 21,
+    "name": "Shooting",
+    "description": "Rifle, pistol, shotgun events",
+    "category": "Precision / Individual"
+  },
+  {
+    "id": 22,
+    "name": "Skateboarding",
+    "description": "Street & park disciplines",
+    "category": "Action / Individual"
+  },
+  {
+    "id": 23,
+    "name": "Sport Climbing",
+    "description": "Lead, boulder, speed climbing",
+    "category": "Action / Individual"
+  },
+  {
+    "id": 24,
+    "name": "Surfing",
+    "description": "Shortboard surfing competition",
+    "category": "Water / Action"
+  },
+  {
+    "id": 25,
+    "name": "Table Tennis",
+    "description": "Ping-pong sport",
+    "category": "Racket/Net"
+  },
+  {
+    "id": 26,
+    "name": "Taekwondo",
+    "description": "Korean martial arts combat sport",
+    "category": "Combat"
+  },
+  {
+    "id": 27,
+    "name": "Tennis",
+    "description": "Singles & doubles tennis",
+    "category": "Racket / Net"
+  },
+  {
+    "id": 28,
+    "name": "Triathlon",
+    "description": "Swim, bike, run combined",
+    "category": "Multi-discipline"
+  },
+  {
+    "id": 29,
+    "name": "Volleyball",
+    "description": "Indoor & beach volleyball",
+    "category": "Team Sport / Net"
+  },
+  {
+    "id": 30,
+    "name": "Weightlifting",
+    "description": "Barbell lifts (snatch, clean & jerk)",
+    "category": "Strength / Individual"
+  },
+  {
+    "id": 31,
+  "name": "Wrestling",
+  "description": "Freestyle & Greco-Roman wrestling",
+  "category": "Combat"
+  }
+]

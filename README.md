@@ -11,7 +11,15 @@
 
 ### Redis Insight from Machine
 * Run this to get the Ip address of internal docker network. ```docker inspect -f '{{range.NetworkSettings.Networks}}{{.IPAddress}}{{end}}' redis```
-* Use that Ip address
+* Use that Ip address to point the redis insight.
 * ![See the config in image](image.png)
+
+
+### Orchestrator
+* A Hook to Orchestrate a game, which will spin infra like producer and redis stream.
+* Send event server to start the sport events
+* Orchestrator would know the which games are currently played - need hashes 
+* For now set one consumer which is leaderboard
+
 
 
